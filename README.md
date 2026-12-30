@@ -5,7 +5,9 @@ Webanwendung für SAP QM: ablaufende Termine: Haltbarkeit, Nachprüfung, Freigab
 ## Stand
 
 - Weboberfläche und ABAP-Objekte sind fertig und gegen Beispieldaten geprüft (Demo-Server, siehe unten).
-- **In SAP noch nicht installiert und nicht getestet.** Feldnamen und Auswertungen müssen am echten System bestätigt werden.
+- **In SAP installiert** (S/4HANA 2023, Paket `$TMP`, Transaktion `ZQM_FRIST`) und am 30.12.2026 gegen echte Daten geöffnet.
+- Gelaufen: Alle sechs Fristen ohne Fehlermeldung; Haltbarkeit, Freigaben und Prüfende zeigten Treffer.
+- Noch nicht bestätigt: Wiederkehrende Prüfung, Maßnahmen und Kalibrierung: Im Testsystem gab es dazu keine Treffer, die Auswertung der Wartungspläne ist deshalb offen.
 
 ## Ansichten
 
